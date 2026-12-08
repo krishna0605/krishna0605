@@ -43,8 +43,8 @@ I'm particularly interested in validating open-source contributions — includin
 <p><code>Next.js</code> <code>Node.js</code> <code>Redis</code> <code>Supabase</code></p>
 <!--START_SECTION:project-nextstop-->
 
-<p><b>Web</b> · <a href="https://github.com/krishna0605/NextStop.AI-Web/commits/main/"><b>38 commits</b></a> · <a href="https://github.com/krishna0605/NextStop.AI-Web/stargazers">★ 0</a><br><sub>Last commit: <a href="https://github.com/krishna0605/NextStop.AI-Web/commit/857319a34ca3ed2fbf1d1b7559e525f9f88fdf2d" title="2026-04-30T05:20:22+00:00">30 Apr 2026</a> · <code>main</code></sub></p>
-<p><b>Desktop</b> · <a href="https://github.com/krishna0605/NextStop.AI-Desktop/commits/master/"><b>36 commits</b></a> · <a href="https://github.com/krishna0605/NextStop.AI-Desktop/stargazers">★ 0</a><br><sub>Last commit: <a href="https://github.com/krishna0605/NextStop.AI-Desktop/commit/4691a2827ae8de35ae4608a2c52f1c53bd5a0637" title="2026-03-30T09:22:15+00:00">30 Mar 2026</a> · <code>master</code></sub></p>
+<p><b>Web</b> · <a href="https://github.com/krishna0605/NextStop.AI-Web/commits/main/"><b>40 commits</b></a> · <a href="https://github.com/krishna0605/NextStop.AI-Web/stargazers">★ 0</a><br><sub>Last commit: <a href="https://github.com/krishna0605/NextStop.AI-Web/commit/e385e054639d71bd720623c0f087f158b5cd49b1" title="2026-12-08T11:27:01+00:00">08 Dec 2026</a> · <code>main</code></sub></p>
+<p><b>Desktop</b> · <a href="https://github.com/krishna0605/NextStop.AI-Desktop/commits/master/"><b>41 commits</b></a> · <a href="https://github.com/krishna0605/NextStop.AI-Desktop/stargazers">★ 0</a><br><sub>Last commit: <a href="https://github.com/krishna0605/NextStop.AI-Desktop/commit/650917f3058cd63ada4ebb0a872a37eb9fbad3be" title="2026-12-08T11:46:58+00:00">08 Dec 2026</a> · <code>master</code></sub></p>
 
 <!--END_SECTION:project-nextstop-->
 <p><a href="https://github.com/krishna0605/NextStop.AI-Web">Web source</a> &middot; <a href="https://github.com/krishna0605/NextStop.AI-Desktop">Desktop source</a> &middot; <a href="https://next-stop-ai-web.vercel.app/">Live app</a></p>
@@ -106,7 +106,7 @@ I'm particularly interested in validating open-source contributions — includin
 
 <!--START_SECTION:updated-->
 
-<sub>Repository data refreshed 2026-12-08 02:10 UTC. Commit counts include all authors on each default branch. Last commit dates link to the changes.</sub>
+<sub>Repository data refreshed 2026-12-08 18:38 UTC. Commit counts include all authors on each default branch. Last commit dates link to the changes.</sub>
 
 <!--END_SECTION:updated-->
 
