@@ -84,7 +84,7 @@ I'm particularly interested in validating open-source contributions — includin
 <p><code>Python</code> <code>Flask</code> <code>scikit-learn</code> <code>YARA</code></p>
 <!--START_SECTION:project-threatforge-->
 
-<p><a href="https://github.com/krishna0605/ThreatForge/commits/main/"><b>525 commits</b></a> · <a href="https://github.com/krishna0605/ThreatForge/stargazers">★ 3</a><br><sub>Last commit: <a href="https://github.com/krishna0605/ThreatForge/commit/7f8fb6a970f57f233e9fe65e40b6c56de4bbd9ea" title="2026-06-03T12:45:00+00:00">03 Jun 2026</a> · <code>main</code></sub></p>
+<p><a href="https://github.com/krishna0605/ThreatForge/commits/main/"><b>2,361 commits</b></a> · <a href="https://github.com/krishna0605/ThreatForge/stargazers">★ 3</a><br><sub>Last commit: <a href="https://github.com/krishna0605/ThreatForge/commit/e1dd46f1f16bddf8bf2c0780197b584cd66885ac" title="2026-12-25T11:43:36+00:00">25 Dec 2026</a> · <code>main</code></sub></p>
 
 <!--END_SECTION:project-threatforge-->
 <p><a href="https://github.com/krishna0605/ThreatForge">Source code</a> &middot; <a href="https://threat-forge.vercel.app/">Live app</a></p>
@@ -106,7 +106,7 @@ I'm particularly interested in validating open-source contributions — includin
 
 <!--START_SECTION:updated-->
 
-<sub>Repository data refreshed 2026-12-25 06:14 UTC. Commit counts include all authors on each default branch. Last commit dates link to the changes.</sub>
+<sub>Repository data refreshed 2026-12-25 13:57 UTC. Commit counts include all authors on each default branch. Last commit dates link to the changes.</sub>
 
 <!--END_SECTION:updated-->
 
@@ -242,9 +242,9 @@ Public repositories ranked by commit contributions, 2025-12-21 to 2026-12-25. Pr
 
 | Repository | Commit contributions |
 | :--- | ---: |
+| [krishna0605/ThreatForge](https://github.com/krishna0605/ThreatForge) | 1,942 |
 | [krishna0605/Netra](https://github.com/krishna0605/Netra) | 233 |
 | [krishna0605/healthdoc](https://github.com/krishna0605/healthdoc) | 161 |
-| [krishna0605/ThreatForge](https://github.com/krishna0605/ThreatForge) | 106 |
 | [krishna0605/vulnscanner](https://github.com/krishna0605/vulnscanner) | 92 |
 | [krishna0605/supabase-harbor](https://github.com/krishna0605/supabase-harbor) | 77 |
 | [krishna0605/Harnish-kapoor-portfolio-](https://github.com/krishna0605/Harnish-kapoor-portfolio-) | 49 |
